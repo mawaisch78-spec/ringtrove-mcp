@@ -42,6 +42,7 @@ Then run `/mcp`, choose `ringtrove` and sign in.
 
 - Texts and calls reach real people and are billed by your provider at its own rates.
 - A connection sends at most 60 texts and starts at most 20 calls an hour, and the same text isn't sent to the same person twice within two minutes.
+- Claude never starts a call spoken by an AI voice agent (Vapi, Bland AI). Calls it starts ring your own phone first, so you do the talking; otherwise it gives you a link to the Ringtrove keypad.
 - Claude can search for numbers to buy but can't buy one, release a number or change forwarding.
 - Sign-in codes in your texts are hidden from Claude unless you switch that off.
 - Disconnect at any time in Ringtrove under Settings, AI assistants.
