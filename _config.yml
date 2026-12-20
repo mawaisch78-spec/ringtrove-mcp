@@ -44,9 +44,9 @@ social:
 
 # Search Console and Bing verification. Uncomment after creating a URL-prefix property for the site address
 # above, choosing "HTML tag", and pasting only the content="..." value. jekyll-seo-tag writes the meta tags.
-# webmaster_verifications:
-#   google: "1RiofuQzrZKYhBFAothBdGFOibsJIc1nv_kBz9_7B5g"
-#   bing: "CAA9144CED2F9D0A92966B2007ED0F5D"
+webmaster_verifications:
+  google: "1RiofuQzrZKYhBFAothBdGFOibsJIc1nv_kBz9_7B5g"
+  bing: "CAA9144CED2F9D0A92966B2007ED0F5D"
 
 # The owner's notes are not part of the site.
 exclude:
