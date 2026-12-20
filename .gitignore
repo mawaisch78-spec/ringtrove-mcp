@@ -1,0 +1,5 @@
+# The directory refuses a plugin version that contains these.
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/

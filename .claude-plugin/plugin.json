@@ -1,0 +1,16 @@
+{
+  "name": "ringtrove",
+  "displayName": "Ringtrove",
+  "version": "1.0.0",
+  "description": "Catch up on missed calls, texts and voicemail, reply by text, and set business hours for the phone numbers in your own Twilio, Telnyx or other provider account.",
+  "author": { "name": "Ringtrove", "url": "https://www.ringtrove.com" },
+  "homepage": "https://www.ringtrove.com/guides/mcp",
+  "repository": "https://github.com/mawaisch78-spec/ringtrove-mcp",
+  "license": "MIT",
+  "keywords": ["phone", "sms", "voicemail", "calls", "twilio", "telnyx", "softphone", "business-hours"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.ringtrove.com/guides/mcp",
+  "supportUrl": "https://www.ringtrove.com/support",
+  "privacyPolicyUrl": "https://www.ringtrove.com/privacy#assistants",
+  "termsOfServiceUrl": "https://www.ringtrove.com/terms"
+}

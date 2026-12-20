@@ -1,0 +1,14 @@
+{
+  "name": "ringtrove",
+  "description": "Ringtrove's plugin for Claude: calls, texts and voicemail on the numbers in your own phone provider account.",
+  "owner": { "name": "Ringtrove", "url": "https://www.ringtrove.com" },
+  "plugins": [
+    {
+      "name": "ringtrove",
+      "source": "./",
+      "description": "Catch up on missed calls, texts and voicemail, reply by text, and set business hours for the phone numbers in your own provider account.",
+      "category": "communication",
+      "tags": ["phone", "sms", "voicemail"]
+    }
+  ]
+}

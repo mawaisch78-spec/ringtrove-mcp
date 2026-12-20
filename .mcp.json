@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ringtrove": {
+      "type": "http",
+      "url": "https://api.ringtrove.com/mcp"
+    }
+  }
+}
