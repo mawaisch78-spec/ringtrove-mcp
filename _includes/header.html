@@ -1,0 +1,13 @@
+<!--
+  Replaces minima 2.5.1's header. Minima lists every page that has a title as a menu link, which would put
+  this site's one long page title in the header. This keeps the site name and adds two plain links.
+-->
+<header class="site-header" role="banner">
+  <div class="wrapper">
+    <a class="site-title" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
+    <nav aria-label="Elsewhere" style="float: right; line-height: 54px;">
+      <a href="https://www.ringtrove.com/" style="margin-left: 16px;">ringtrove.com</a>
+      <a href="https://github.com/{{ site.plugin_repo }}" style="margin-left: 16px;">Source</a>
+    </nav>
+  </div>
+</header>

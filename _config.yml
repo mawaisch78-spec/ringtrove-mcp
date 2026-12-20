@@ -1,0 +1,54 @@
+# Jekyll configuration for the Ringtrove GitHub Pages introduction.
+# Builds with GitHub Pages' own "Deploy from a branch" build: no Gemfile and no Actions workflow needed.
+# Every plugin and the theme below are on GitHub Pages' supported list (pages.github.com/versions.json).
+#
+# Written for the fallback set-up: a gh-pages branch of github.com/mawaisch78-spec/ringtrove-mcp,
+# served at https://mawaisch78-spec.github.io/ringtrove-mcp/
+#
+# For an organisation site instead (repository <org>/<org>.github.io, served at https://<org>.github.io/),
+# change these two lines:
+#   url: "https://<org>.github.io"
+#   baseurl: ""
+# and, if the plugin repository moves to the organisation, plugin_repo further down.
+
+title: Ringtrove
+description: >-
+  Ringtrove is a phone app for numbers you already hold at Twilio, Telnyx and ten other providers:
+  how it connects, what it can't do, and its Claude plugin.
+url: "https://mawaisch78-spec.github.io"
+baseurl: "/ringtrove-mcp"
+
+lang: en-GB
+locale: en_GB
+
+theme: minima
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed   # minima 2.5.1's head calls feed_meta, so keep this listed; there are no posts to publish
+
+# Shown in minima's footer as a mail link.
+email: support@ringtrove.com
+
+# The plugin's GitHub repository, as owner/name. index.md and _includes/header.html read it for the
+# install command and the source links, so a move to an organisation is a one-line change here.
+plugin_repo: mawaisch78-spec/ringtrove-mcp
+
+# Read by jekyll-seo-tag for the structured data that names the site's owner.
+social:
+  name: Ringtrove
+  links:
+    - "https://www.ringtrove.com"
+    - "https://github.com/mawaisch78-spec/ringtrove-mcp"
+
+# Search Console and Bing verification. Uncomment after creating a URL-prefix property for the site address
+# above, choosing "HTML tag", and pasting only the content="..." value. jekyll-seo-tag writes the meta tags.
+# webmaster_verifications:
+#   google: "PASTE-GOOGLE-SEARCH-CONSOLE-TOKEN-HERE"
+#   bing: "PASTE-BING-WEBMASTER-TOOLS-TOKEN-HERE"
+
+# The owner's notes are not part of the site.
+exclude:
+  - PUBLISHING.md
+  - README.md
