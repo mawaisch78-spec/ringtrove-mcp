@@ -1,6 +1,6 @@
 ---
 name: connect-provider
-description: Connect the user's phone provider account (Twilio, Telnyx, SignalWire, Vonage, Plivo, Sinch, Bandwidth, Bird, Infobip, Sonetel, Vapi or Bland AI) to Ringtrove and add its phone numbers. Use when the user wants to set up Ringtrove, connect a provider, add a number or check that a number works.
+description: Connect the user's phone provider account (Twilio, Telnyx, SignalWire, Vonage, Plivo, Sinch, Bandwidth, Bird, Infobip, Sonetel, Vapi, Bland AI or Retell AI) to Ringtrove and add its phone numbers. Use when the user wants to set up Ringtrove, connect a provider, add a number or check that a number works.
 ---
 
 # Connect a phone provider
