@@ -1,6 +1,6 @@
 # Ringtrove MCP server and Claude plugin
 
-[Ringtrove](https://www.ringtrove.com) is a phone app for the numbers you already have at a telephony provider: Twilio, Telnyx, SignalWire, Vonage, Plivo, Sinch, Bandwidth, Bird, Infobip, Sonetel, Vapi or Bland AI. Its MCP server connects Claude, ChatGPT and other AI assistants to your Ringtrove account, so you can ask about your calls, texts and voicemail, and act on them, in a conversation.
+[Ringtrove](https://www.ringtrove.com) is a phone app for the numbers you already have at a telephony provider: Twilio, Telnyx, SignalWire, Vonage, Plivo, Sinch, Bandwidth, Bird, Infobip, Sonetel, Vapi, Bland AI or Retell AI. Its MCP server connects Claude, ChatGPT and other AI assistants to your Ringtrove account, so you can ask about your calls, texts and voicemail, and act on them, in a conversation.
 
 The server is hosted, so there is nothing to run yourself:
 
@@ -74,7 +74,7 @@ You choose what an assistant may do when you connect it. Reading is always on, a
 
 - Texts and calls reach real people and are billed by your provider at its own rates.
 - A connection sends at most 60 texts and starts at most 20 calls an hour, and the same text isn't sent to the same person twice within two minutes.
-- An assistant never starts a call spoken by an AI voice agent (Vapi, Bland AI). Calls it starts ring your own phone first, so you do the talking; otherwise it gives you a link to the Ringtrove keypad.
+- An assistant never starts a call spoken by an AI voice agent (Vapi, Bland AI, Retell AI). Calls it starts ring your own phone first, so you do the talking; otherwise it gives you a link to the Ringtrove keypad.
 - An assistant can search for numbers to buy but can't buy one, release a number or change forwarding.
 - Sign-in codes in your texts are hidden from the assistant unless you switch that off. Ringtrove recognises the usual wording, so it may miss some.
 - Disconnect at any time in Ringtrove under Settings, AI assistants.
