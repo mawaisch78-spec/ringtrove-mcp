@@ -39,6 +39,10 @@ Then enter `/mcp` in Claude Code, choose `ringtrove` and sign in.
 
 Then enter `/mcp`, choose `ringtrove` and sign in.
 
+**Kiro:** select the button, then confirm in Kiro and sign in to Ringtrove in your browser.
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=ringtrove&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.ringtrove.com%2Fmcp%22%7D)
+
 **ChatGPT, VS Code and others:** follow the [setup guide](https://www.ringtrove.com/guides/mcp). Any assistant that supports remote MCP servers over HTTP with OAuth sign-in can use the address above.
 
 ## Tools
